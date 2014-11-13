@@ -42,25 +42,19 @@ RestSharp.Portable is a portable library with classes similar to [RestSharp](htt
 The following is an example to get the ticker from the bitstamp.net website.
 
 ## The result class
-```
-#!csharp
-public class TickerResult
-{
-	public decimal Last { get; set; }
-	public decimal High { get; set; }
-	public decimal Low { get; set; }
-	public decimal Volume { get; set; }
-	public decimal Bid { get; set; }
-	public decimal Ask { get; set; }
-}
-```
+
+    public class TickerResult
+    {
+        public decimal Last { get; set; }
+        public decimal High { get; set; }
+        public decimal Low { get; set; }
+        public decimal Volume { get; set; }
+        public decimal Bid { get; set; }
+        public decimal Ask { get; set; }
+    }
 
 We use the class with:
 
-```
-#!csharp
-
-var client = new RestClient(new Uri("https://www.bitstamp.net/api/"));
-var request = new RestRequest("ticker", HttpMethod.Get);
-var result = await client.Execute<TickerResult>(request);
-```
+    var client = new RestClient(new Uri("https://www.bitstamp.net/api/"));
+    var request = new RestRequest("ticker", HttpMethod.Get);
+    var result = await client.Execute<TickerResult>(request);
