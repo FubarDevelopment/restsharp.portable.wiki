@@ -43,6 +43,7 @@ The following is an example to get the ticker from the bitstamp.net website.
 
 ## The result class
 
+```csharp
     public class TickerResult
     {
         public decimal Last { get; set; }
@@ -52,9 +53,12 @@ The following is an example to get the ticker from the bitstamp.net website.
         public decimal Bid { get; set; }
         public decimal Ask { get; set; }
     }
+```
 
 We use the class with:
 
+```csharp
     var client = new RestClient(new Uri("https://www.bitstamp.net/api/"));
     var request = new RestRequest("ticker", HttpMethod.Get);
     var result = await client.Execute<TickerResult>(request);
+```
