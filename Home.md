@@ -11,6 +11,8 @@ RestSharp.Portable is a portable library with classes similar to [RestSharp](htt
 * Async API
 * API very similar to [RestSharp](http://restsharp.org/)
 * Configurable content encoding support
+* OAuth 1.0 support
+* OAuth 2.0 support
 
 ## Supported platforms
 
@@ -19,7 +21,15 @@ RestSharp.Portable is a portable library with classes similar to [RestSharp](htt
 * .NET Native
 * Windows Phone 8
 * Silverlight 5
+* Xamarin.Android
+* Xamarin.MonoTouch (old API)
+* Xamarin.iOS
 * Portable Class Libraries
+
+# Roadmap
+
+* Support for SOCKS proxies is in the works
+* More ideas and pull requests are welcome :)
 
 # Dependencies
 
