@@ -28,7 +28,7 @@ RestSharp.Portable is a portable library with classes similar to [RestSharp](htt
 
 # Roadmap
 
-* Support for SOCKS proxies is in the works
+* Support for [SOCKS proxies](https://github.com/fubar-coder/RestSharp.Portable.Socks) is in the works
 * More ideas and pull requests are welcome :)
 
 # Dependencies
